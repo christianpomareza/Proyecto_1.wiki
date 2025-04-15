@@ -15,7 +15,7 @@ Documentación inicial en el repositorio (GitHub).
 
 Entregables: Documento inicial con objetivos, nombre del proyecto, cronograma, y repositorio de GitHub.
 
-* Semana 2: Investigaciones Similares y Diagramas de Flujo
+* # Semana 2: Investigaciones Similares y Diagramas de Flujo
 Objetivo del Sprint: Investigar y analizar proyectos o investigaciones similares, crear diagramas de flujo para el proceso de extracción de datos.
 
 Actividades:
@@ -30,7 +30,7 @@ Documentar en GitHub sobre las investigaciones previas.
 
 Entregables: Informe sobre investigaciones similares, diagramas de flujo, y documentación en GitHub.
 
-* Semana 3: Presentación de la Documentación en Wiki de GitHub
+* # Semana 3: Presentación de la Documentación en Wiki de GitHub
 Objetivo del Sprint: Crear una wiki detallada en GitHub con la estructura básica del proyecto y su documentación.
 
 Actividades:
@@ -43,7 +43,7 @@ Crear una guía básica para la extracción de datos en dispositivos Android.
 
 Entregables: Wiki en GitHub con estructura del proyecto, documentación sobre el sistema Android y guías iniciales.
 
-* Semana 4: Instalación de Herramientas y Desarrollo Inicial
+* # Semana 4: Instalación de Herramientas y Desarrollo Inicial
 Objetivo del Sprint: Instalar y configurar las herramientas necesarias para el proyecto y comenzar el desarrollo inicial de la herramienta.
 
 Actividades:
