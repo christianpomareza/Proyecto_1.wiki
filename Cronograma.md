@@ -102,7 +102,7 @@ Realizar pruebas de exportación y verificar la correcta presentación de los da
 
 Entregables: Funcionalidad de exportación de datos, resultados de pruebas documentados.
 
-* # Sprint 8 (Semana 8): Refinamiento, Documentación Final y Presentación
+* # Semana 8: Refinamiento, Documentación Final y Presentación
 Objetivo del Sprint: Refinar el programa, mejorar la interfaz, preparar la documentación final y realizar la presentación.
 
 Actividades:
