@@ -1,4 +1,4 @@
-* # Semana 1: Presentación del Proyecto y Definición de Objetivos
+* # Sprint 1 (Semana 1): Presentación del Proyecto y Definición de Objetivos
 Objetivo del Sprint: Definir el nombre del proyecto, establecer objetivos, explicar el propósito, y las tareas iniciales.
 
 Actividades:
@@ -15,7 +15,7 @@ Documentación inicial en el repositorio (GitHub).
 
 Entregables: Documento inicial con objetivos, nombre del proyecto, cronograma, y repositorio de GitHub.
 
-* # Semana 2: Investigaciones Similares y Diagramas de Flujo
+* # Sprint 2 (Semana 2): Investigaciones Similares y Diagramas de Flujo
 Objetivo del Sprint: Investigar y analizar proyectos o investigaciones similares, crear diagramas de flujo para el proceso de extracción de datos.
 
 Actividades:
@@ -30,7 +30,7 @@ Documentar en GitHub sobre las investigaciones previas.
 
 Entregables: Informe sobre investigaciones similares, diagramas de flujo, y documentación en GitHub.
 
-* # Semana 3: Presentación de la Documentación en Wiki de GitHub
+* # Sprint 3 (Semana 3): Presentación de la Documentación en Wiki de GitHub
 Objetivo del Sprint: Crear una wiki detallada en GitHub con la estructura básica del proyecto y su documentación.
 
 Actividades:
@@ -43,7 +43,7 @@ Crear una guía básica para la extracción de datos en dispositivos Android.
 
 Entregables: Wiki en GitHub con estructura del proyecto, documentación sobre el sistema Android y guías iniciales.
 
-* # Semana 4: Instalación de Herramientas y Desarrollo Inicial
+* # Sprint 4 (Semana 4): Instalación de Herramientas y Desarrollo Inicial
 Objetivo del Sprint: Instalar y configurar las herramientas necesarias para el proyecto y comenzar el desarrollo inicial de la herramienta.
 
 Actividades:
@@ -58,7 +58,7 @@ Primeras pruebas de conexión con un dispositivo Android.
 
 Entregables: Herramientas instaladas, entorno de desarrollo listo, y scripts iniciales.
 
-* # Semana 5 (13/04 -> 20/04): 
+* # Sprint 5 (Semana 5) (13/04 -> 20/04): 
 
 Actividades:
 Definición de la metodología del proyecto en Trello. (Danitza)
@@ -102,7 +102,7 @@ Realizar pruebas de exportación y verificar la correcta presentación de los da
 
 Entregables: Funcionalidad de exportación de datos, resultados de pruebas documentados.
 
-* # Semana 8: Refinamiento, Documentación Final y Presentación
+* # Sprint 1Semana 8: Refinamiento, Documentación Final y Presentación
 Objetivo del Sprint: Refinar el programa, mejorar la interfaz, preparar la documentación final y realizar la presentación.
 
 Actividades:
