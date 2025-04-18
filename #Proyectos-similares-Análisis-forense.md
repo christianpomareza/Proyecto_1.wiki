@@ -26,7 +26,7 @@ Este documento recoge herramientas, repositorios y proyectos reales relacionados
 
 ## 6. Análisis Forense de Andriller**
    - **Descripción:** Investigación que examina el uso de **Andriller**, una herramienta avanzada para el análisis forense en dispositivos Android, que cubre desde la recuperación de contraseñas hasta el análisis de aplicaciones instaladas.
-   - **Artículo:** [Andriller: Análisis Forense en Android](https://github.com/den4ik/andriller)  
+   - **Artículo:** [Andriller: Análisis Forense en Android](https://github.com/den4uk/andriller)  
 
 
 
