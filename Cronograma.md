@@ -112,4 +112,4 @@
 ### Entregables:
 - Código final, documentación completa, presentación final.
 
-![Cronograma](tabla.png) 
+![Tabla](https://github.com/usuario/repositorio/raw/main/tabla.png)
