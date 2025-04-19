@@ -111,3 +111,5 @@
 
 ### Entregables:
 - Código final, documentación completa, presentación final.
+
+![Diagrama de Clases](tabla.png)
